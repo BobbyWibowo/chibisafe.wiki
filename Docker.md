@@ -1,0 +1,1 @@
+If you want to use this on Docker, please check out [docker directory](https://github.com/BobbyWibowo/lolisafe/tree/safe.fiery.me/docker#docker).
