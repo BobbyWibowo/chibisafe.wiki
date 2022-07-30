@@ -13,6 +13,7 @@ server {
         client_max_body_size 10240m;
 
         proxy_pass http://localhost;
+        # proxy_pass http://127.0.0.1:9999; # You can also do it this way directly.
         proxy_redirect off;
         proxy_http_version 1.1;
 
