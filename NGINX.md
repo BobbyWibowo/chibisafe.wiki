@@ -1,4 +1,4 @@
-Here is gist of what you will need in your NGINX config file:
+Here is the gist of what you will need in your NGINX config file:
 
 ```conf
 upstream lolisafe {
@@ -41,6 +41,8 @@ server {
 }
 ```
 
-That is just the bare bones of what you will need if you choose to serve uploaded files with lolisafe (i.e. having `serveFilesWithNode` option enabled in lolisafe config).
+That is just the bare bones of what you will need if you choose to serve uploaded files via lolisafe (i.e. having `serveFilesWithNode` option enabled in lolisafe config).
 
-You will need more elaborate configs if you want to do things such as serving uploaded files directly with NGINX and whatnot. It will then also open up the possibility of having files be served on a different domain from the lolisafe homepage, among other things.
+You will need more elaborate configs, if you want to do things such as serving uploaded files directly with NGINX and whatnot.
+
+It will then also open up the possibility of having files be served on a different domain from the lolisafe homepage's domain, among other things.
