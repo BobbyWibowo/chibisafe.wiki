@@ -1,6 +1,6 @@
 Here is the gist of what you will need in your NGINX config file:
 
-```conf
+```nginx
 upstream lolisafe {
     # Change this port if required.
     server 127.0.0.1:9999;
